@@ -50,3 +50,5 @@ public function getAgility(){
 $personnage = new Personnage("Jordan", "M", 30, 30, 20, 100);
 
 echo $personnage->getEndurance();
+
+//Je suis gavé là
