@@ -46,6 +46,11 @@ public function getAgility(){
     $agilityMax= min($agility, 100);
     return $agilityMax;
 }
+public function getLife(){
+    $life = $this->life;
+    $lifeMax= min($life, 100);
+    return $lifeMax;
+}
 }
 $personnage = new Personnage("Jordan", "M", 30, 30, 20, 100);
 
